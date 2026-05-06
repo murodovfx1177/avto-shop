@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cmd /c \"dir C:\\\\ 2>nul\")",
+      "PowerShell(cmd /c \"dir \"\"C:\\\\Program Files\"\" 2>nul\")"
+    ]
+  }
+}

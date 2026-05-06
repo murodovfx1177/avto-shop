@@ -1,0 +1,6 @@
+-keep class com.example.autoshop.data.api.dto.** { *; }
+-keep class com.example.autoshop.data.db.entity.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoShop</string>
+    <string name="slogan">Ehtiyot qismlar do\'koni</string>
+
+    <!-- Auth -->
+    <string name="login">Kirish</string>
+    <string name="register">Ro\'yxatdan o\'tish</string>
+    <string name="email">Email</string>
+    <string name="password">Parol</string>
+    <string name="confirm_password">Parolni tasdiqlash</string>
+    <string name="full_name">To\'liq ism</string>
+    <string name="phone">Telefon raqam</string>
+    <string name="no_account_register">Hisobingiz yo\'qmi? Ro\'yxatdan o\'ting</string>
+    <string name="have_account_login">Hisobingiz bormi? Kiring</string>
+    <string name="error_email_required">Email kiriting</string>
+    <string name="error_password_required">Parol kiriting</string>
+
+    <!-- Home -->
+    <string name="categories">Kategoriyalar</string>
+    <string name="popular_products">Mashhur mahsulotlar</string>
+
+    <!-- Catalog -->
+    <string name="catalog">Katalog</string>
+    <string name="search_products">Mahsulot qidirish…</string>
+    <string name="no_products">Mahsulotlar topilmadi</string>
+
+    <!-- Product Detail -->
+    <string name="product_detail">Mahsulot haqida</string>
+    <string name="description">Tavsif</string>
+    <string name="add_to_cart">Savatga qo\'shish</string>
+    <string name="added_to_cart">Savatga qo\'shildi!</string>
+    <string name="in_stock_format">Omborda: %d dona</string>
+
+    <!-- Cart -->
+    <string name="cart">Savat</string>
+    <string name="cart_empty">Savat bo\'sh</string>
+    <string name="total">Jami:</string>
+    <string name="checkout">Buyurtma berish</string>
+
+    <!-- Order -->
+    <string name="place_order">Buyurtma berish</string>
+    <string name="delivery_info">Yetkazib berish ma\'lumotlari</string>
+    <string name="delivery_address">Yetkazib berish manzili</string>
+    <string name="order_note">Izoh (ixtiyoriy)</string>
+    <string name="confirm_order">Buyurtmani tasdiqlash</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="contact_info">Telefon raqam</string>
+    <string name="logout">Chiqish</string>
+</resources>
